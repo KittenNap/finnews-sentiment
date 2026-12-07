@@ -1,0 +1,489 @@
+{
+  "config": {
+    "embedding_dim": 64,
+    "hidden_size": 64,
+    "hidden_layers": 1,
+    "activation": "relu",
+    "residual": false,
+    "dropout": 0.3
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "patience": 5,
+    "seed": 42
+  },
+  "vocabulary_size": 3738,
+  "parameters": 243587,
+  "parameters_by_layer": {
+    "слой": [
+      "векторы слов V·d",
+      "скрытый d·H + H",
+      "выходной H·K + K",
+      "всего"
+    ],
+    "параметров": [
+      239232,
+      4160,
+      195,
+      243587
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "seconds": 0.2761684350007272,
+      "train_loss": 0.8737920342325882,
+      "train_accuracy": 0.5966312056737588,
+      "train_macro_f1": 0.25588717188186805,
+      "validation_loss": 0.8705943438632429,
+      "validation_accuracy": 0.5977961432506887,
+      "validation_macro_f1": 0.2589906742867269,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "seconds": 0.27612911100004567,
+      "train_loss": 0.8196179010062071,
+      "train_accuracy": 0.641548463356974,
+      "train_macro_f1": 0.36364565147555467,
+      "validation_loss": 0.8338814763655019,
+      "validation_accuracy": 0.6377410468319559,
+      "validation_macro_f1": 0.3591919825981578,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "seconds": 0.2485233959996549,
+      "train_loss": 0.7721321334793776,
+      "train_accuracy": 0.6690307328605201,
+      "train_macro_f1": 0.41251163138197794,
+      "validation_loss": 0.8060450824824247,
+      "validation_accuracy": 0.6446280991735537,
+      "validation_macro_f1": 0.38803626661629637,
+      "best": true
+    },
+    {
+      "epoch": 4,
+      "seconds": 0.253715724000358,
+      "train_loss": 0.728742728560247,
+      "train_accuracy": 0.6858747044917257,
+      "train_macro_f1": 0.4381882720687671,
+      "validation_loss": 0.7835769474342178,
+      "validation_accuracy": 0.6556473829201102,
+      "validation_macro_f1": 0.4118844118844119,
+      "best": true
+    },
+    {
+      "epoch": 5,
+      "seconds": 0.2444344909999927,
+      "train_loss": 0.6868689161665896,
+      "train_accuracy": 0.7136524822695035,
+      "train_macro_f1": 0.48271678554792685,
+      "validation_loss": 0.7646814420531932,
+      "validation_accuracy": 0.6707988980716253,
+      "validation_macro_f1": 0.43585711664963184,
+      "best": true
+    },
+    {
+      "epoch": 6,
+      "seconds": 0.23926137799935532,
+      "train_loss": 0.641504761175061,
+      "train_accuracy": 0.7358156028368794,
+      "train_macro_f1": 0.540093021759823,
+      "validation_loss": 0.7416194649438884,
+      "validation_accuracy": 0.6776859504132231,
+      "validation_macro_f1": 0.44980387634817576,
+      "best": true
+    },
+    {
+      "epoch": 7,
+      "seconds": 0.25093604100038647,
+      "train_loss": 0.6050525466882872,
+      "train_accuracy": 0.7603427895981087,
+      "train_macro_f1": 0.6291408346810182,
+      "validation_loss": 0.7247377290870204,
+      "validation_accuracy": 0.6983471074380165,
+      "validation_macro_f1": 0.5418046515168817,
+      "best": true
+    },
+    {
+      "epoch": 8,
+      "seconds": 0.24640480400012166,
+      "train_loss": 0.565101677503428,
+      "train_accuracy": 0.7804373522458629,
+      "train_macro_f1": 0.661317524049377,
+      "validation_loss": 0.715860260255409,
+      "validation_accuracy": 0.699724517906336,
+      "validation_macro_f1": 0.5741525260241838,
+      "best": true
+    },
+    {
+      "epoch": 9,
+      "seconds": 0.23751047699988703,
+      "train_loss": 0.5255376858632334,
+      "train_accuracy": 0.7993498817966903,
+      "train_macro_f1": 0.7002904315189286,
+      "validation_loss": 0.6952958069228601,
+      "validation_accuracy": 0.7066115702479339,
+      "validation_macro_f1": 0.5958818835365839,
+      "best": true
+    },
+    {
+      "epoch": 10,
+      "seconds": 0.24286380800003826,
+      "train_loss": 0.48608137586156247,
+      "train_accuracy": 0.8135342789598109,
+      "train_macro_f1": 0.7290754912060557,
+      "validation_loss": 0.6821821364817869,
+      "validation_accuracy": 0.7038567493112947,
+      "validation_macro_f1": 0.5847799968183005,
+      "best": true
+    },
+    {
+      "epoch": 11,
+      "seconds": 0.2461575500001345,
+      "train_loss": 0.45489471108073604,
+      "train_accuracy": 0.8256501182033097,
+      "train_macro_f1": 0.7448741575962826,
+      "validation_loss": 0.6707884175061523,
+      "validation_accuracy": 0.7134986225895317,
+      "validation_macro_f1": 0.5964834812824535,
+      "best": true
+    },
+    {
+      "epoch": 12,
+      "seconds": 0.24085817900049733,
+      "train_loss": 0.4210900858784398,
+      "train_accuracy": 0.8386524822695035,
+      "train_macro_f1": 0.7742394412951811,
+      "validation_loss": 0.660658142619225,
+      "validation_accuracy": 0.731404958677686,
+      "validation_macro_f1": 0.6478446601941749,
+      "best": true
+    },
+    {
+      "epoch": 13,
+      "seconds": 0.245850621999125,
+      "train_loss": 0.3911961355107896,
+      "train_accuracy": 0.8519503546099291,
+      "train_macro_f1": 0.7937996441282236,
+      "validation_loss": 0.652665761384097,
+      "validation_accuracy": 0.7355371900826446,
+      "validation_macro_f1": 0.6599502830446272,
+      "best": true
+    },
+    {
+      "epoch": 14,
+      "seconds": 0.26643479999984265,
+      "train_loss": 0.36571413405398107,
+      "train_accuracy": 0.8637706855791962,
+      "train_macro_f1": 0.8091384888677933,
+      "validation_loss": 0.6493631625963636,
+      "validation_accuracy": 0.7382920110192838,
+      "validation_macro_f1": 0.6610972676363364,
+      "best": true
+    },
+    {
+      "epoch": 15,
+      "seconds": 0.25592635900102323,
+      "train_loss": 0.3390335380044671,
+      "train_accuracy": 0.874113475177305,
+      "train_macro_f1": 0.8264915580439157,
+      "validation_loss": 0.6479911733593166,
+      "validation_accuracy": 0.7451790633608816,
+      "validation_macro_f1": 0.6850667451776014,
+      "best": true
+    },
+    {
+      "epoch": 16,
+      "seconds": 0.25478068600023107,
+      "train_loss": 0.31932007435083953,
+      "train_accuracy": 0.8812056737588653,
+      "train_macro_f1": 0.8428533758464987,
+      "validation_loss": 0.6407182277398332,
+      "validation_accuracy": 0.7575757575757576,
+      "validation_macro_f1": 0.693825750412118,
+      "best": true
+    },
+    {
+      "epoch": 17,
+      "seconds": 0.26805249099925277,
+      "train_loss": 0.2967946999321029,
+      "train_accuracy": 0.8945035460992907,
+      "train_macro_f1": 0.8601636515662022,
+      "validation_loss": 0.6399784206358854,
+      "validation_accuracy": 0.7534435261707989,
+      "validation_macro_f1": 0.6914597092065745,
+      "best": true
+    },
+    {
+      "epoch": 18,
+      "seconds": 0.24826064100125222,
+      "train_loss": 0.27696300454737166,
+      "train_accuracy": 0.8986406619385343,
+      "train_macro_f1": 0.867650246098301,
+      "validation_loss": 0.6396479531096361,
+      "validation_accuracy": 0.7534435261707989,
+      "validation_macro_f1": 0.6921721920370515,
+      "best": true
+    },
+    {
+      "epoch": 19,
+      "seconds": 0.3057129620010528,
+      "train_loss": 0.261470505954526,
+      "train_accuracy": 0.9057328605200946,
+      "train_macro_f1": 0.8782536957058565,
+      "validation_loss": 0.6467013035595581,
+      "validation_accuracy": 0.7589531680440771,
+      "validation_macro_f1": 0.69392506043659,
+      "best": false
+    },
+    {
+      "epoch": 20,
+      "seconds": 0.3217719650001527,
+      "train_loss": 0.2426056339103843,
+      "train_accuracy": 0.91725768321513,
+      "train_macro_f1": 0.8937528097091801,
+      "validation_loss": 0.6492714031340334,
+      "validation_accuracy": 0.7506887052341598,
+      "validation_macro_f1": 0.7025866645606554,
+      "best": false
+    },
+    {
+      "epoch": 21,
+      "seconds": 0.3076190850006242,
+      "train_loss": 0.22883207085002963,
+      "train_accuracy": 0.9240543735224587,
+      "train_macro_f1": 0.8988906038586876,
+      "validation_loss": 0.6564783810255613,
+      "validation_accuracy": 0.756198347107438,
+      "validation_macro_f1": 0.7107064678370213,
+      "best": false
+    },
+    {
+      "epoch": 22,
+      "seconds": 0.2968329030009045,
+      "train_loss": 0.21537136446781474,
+      "train_accuracy": 0.9332151300236406,
+      "train_macro_f1": 0.9163142102726617,
+      "validation_loss": 0.6480610071791761,
+      "validation_accuracy": 0.7575757575757576,
+      "validation_macro_f1": 0.70938749623153,
+      "best": false
+    },
+    {
+      "epoch": 23,
+      "seconds": 0.26659327800007304,
+      "train_loss": 0.2026513165334156,
+      "train_accuracy": 0.9394208037825059,
+      "train_macro_f1": 0.9218606878044424,
+      "validation_loss": 0.6568853011144422,
+      "validation_accuracy": 0.7520661157024794,
+      "validation_macro_f1": 0.7074638343919402,
+      "best": false
+    }
+  ],
+  "best_epoch": 18,
+  "validation": {
+    "accuracy": 0.7534435261707989,
+    "macro_f1": 0.6921721920370515,
+    "log_loss": 0.6396479760012272,
+    "roc_auc": 0.8591858450912527,
+    "per_class": {
+      "negative": {
+        "precision": 0.6756756756756757,
+        "recall": 0.5494505494505495,
+        "f1": 0.6060606060606061,
+        "support": 91
+      },
+      "neutral": {
+        "precision": 0.7936170212765957,
+        "recall": 0.8654292343387471,
+        "f1": 0.827968923418424,
+        "support": 431
+      },
+      "positive": {
+        "precision": 0.6813186813186813,
+        "recall": 0.6078431372549019,
+        "f1": 0.6424870466321243,
+        "support": 204
+      }
+    },
+    "confusion": [
+      [
+        50,
+        28,
+        13
+      ],
+      [
+        13,
+        373,
+        45
+      ],
+      [
+        11,
+        69,
+        124
+      ]
+    ]
+  },
+  "math_example": {
+    "sentence": "The agreement strengthens our long-term partnership with Nokia Siemens Networks .",
+    "tokens": [
+      "the",
+      "agreement",
+      "strengthens",
+      "our",
+      "long-term",
+      "partnership",
+      "with",
+      "nokia",
+      "siemens",
+      "networks",
+      "."
+    ],
+    "ids": [
+      3,
+      105,
+      1,
+      86,
+      554,
+      1917,
+      25,
+      79,
+      650,
+      283,
+      4
+    ],
+    "true_class": "positive",
+    "s_head": [
+      -0.011699999682605267,
+      -0.1551000028848648,
+      0.23819999396800995,
+      -0.4327000081539154,
+      -0.289900004863739,
+      0.27079999446868896
+    ],
+    "z_head": [
+      -0.18310000002384186,
+      -0.08079999685287476,
+      0.49540001153945923,
+      -0.3257000148296356,
+      0.0019000000320374966,
+      -0.37689998745918274
+    ],
+    "h_head": [
+      0.0,
+      0.0,
+      0.49540001153945923,
+      0.0,
+      0.0019000000320374966,
+      0.0
+    ],
+    "active_neurons": 30,
+    "logits": [
+      -1.8838000297546387,
+      -0.13429999351501465,
+      1.871500015258789
+    ],
+    "probabilities": [
+      0.02019999921321869,
+      0.11620000004768372,
+      0.8636000156402588
+    ],
+    "loss": 0.1466,
+    "max_difference_with_pytorch": 1.1920928955078125e-07,
+    "output_gradient": [
+      0.0202,
+      0.1162,
+      -0.1364
+    ],
+    "gradient_differences": {
+      "embedding.weight": 5.587935447692871e-09,
+      "hidden.0.linear.weight": 2.3274888030777596e-08,
+      "output.weight": 5.1661778854850127e-08
+    }
+  },
+  "epoch_seconds_mean": 0.262643442869771,
+  "epoch_seconds_min": 0.23751047699988703,
+  "total_seconds": 6.040799186004733,
+  "single_milliseconds": 0.23718099964753492,
+  "projection_explained": [
+    0.4200745224952698,
+    0.2244001179933548
+  ],
+  "agreement": [
+    {
+      "index": "51–66 %",
+      "accuracy": 0.573,
+      "count": 89
+    },
+    {
+      "index": "67–75 %",
+      "accuracy": 0.5923,
+      "count": 130
+    },
+    {
+      "index": "76–99 %",
+      "accuracy": 0.7456,
+      "count": 169
+    },
+    {
+      "index": "100 %",
+      "accuracy": 0.8669,
+      "count": 338
+    }
+  ],
+  "handmade": [
+    {
+      "предложение": "Operating profit fell to EUR 2.1 mn from EUR 5.3 mn a year earlier .",
+      "ожидается": "negative",
+      "ответ": "negative",
+      "вероятность": 0.9200000166893005
+    },
+    {
+      "предложение": "Operating profit rose to EUR 5.3 mn from EUR 2.1 mn a year earlier .",
+      "ожидается": "positive",
+      "ответ": "positive",
+      "вероятность": 0.9100000262260437
+    },
+    {
+      "предложение": "The company 's net loss narrowed to EUR 0.4 mn from EUR 1.2 mn .",
+      "ожидается": "positive",
+      "ответ": "positive",
+      "вероятность": 0.9100000262260437
+    },
+    {
+      "предложение": "The company 's net loss widened to EUR 1.2 mn from EUR 0.4 mn .",
+      "ожидается": "negative",
+      "ответ": "positive",
+      "вероятность": 0.6299999952316284
+    },
+    {
+      "предложение": "The company won a EUR 30 mn order from a German customer .",
+      "ожидается": "positive",
+      "ответ": "positive",
+      "вероятность": 0.9900000095367432
+    },
+    {
+      "предложение": "The annual general meeting will be held in Helsinki on 25 March .",
+      "ожидается": "neutral",
+      "ответ": "neutral",
+      "вероятность": 0.9900000095367432
+    },
+    {
+      "предложение": "Net sales did not increase in the third quarter .",
+      "ожидается": "negative",
+      "ответ": "positive",
+      "вероятность": 0.6000000238418579
+    }
+  ],
+  "word_counts": {
+    "rose": 76,
+    "fell": 43,
+    "narrowed": 14,
+    "widened": 3,
+    "not": 70
+  }
+}

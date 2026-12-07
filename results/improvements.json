@@ -1,0 +1,1032 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "transformer_seeds": [
+    1,
+    2,
+    3
+  ],
+  "tuned": {
+    "embedding_dim": 64,
+    "hidden_size": 64,
+    "hidden_layers": 0,
+    "activation": "relu",
+    "residual": false,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  "references": [
+    {
+      "вариант": "всегда «нейтральная»",
+      "accuracy": 0.59366391184573,
+      "macro_f1": 0.24834341688274272,
+      "log_loss": 5.6137417033062285,
+      "roc_auc": 0.5,
+      "negative_f1": 0.0,
+      "test_accuracy": 0.59366391184573,
+      "test_macro_f1": 0.24834341688274272,
+      "test_log_loss": 5.6137417033062285,
+      "test_roc_auc": 0.5,
+      "test_negative_f1": 0.0
+    },
+    {
+      "вариант": "TF-IDF + логистическая регрессия",
+      "accuracy": 0.7920110192837465,
+      "macro_f1": 0.7340806567242133,
+      "log_loss": 0.545872553480793,
+      "roc_auc": 0.8913959310265844,
+      "negative_f1": 0.6530612244897959,
+      "test_accuracy": 0.778236914600551,
+      "test_macro_f1": 0.7279737491502197,
+      "test_log_loss": 0.5523488559641109,
+      "test_roc_auc": 0.8851915638738089,
+      "test_negative_f1": 0.6797385620915033
+    }
+  ],
+  "validation": [
+    {
+      "вариант": "v1 базовая",
+      "accuracy_mean": 0.75041322,
+      "macro_f1_mean": 0.69284878,
+      "negative_f1_mean": 0.63072257,
+      "log_loss_mean": 0.66431469,
+      "roc_auc_mean": 0.84649889,
+      "best_epoch_mean": 16.8,
+      "train_seconds_mean": 6.03030707,
+      "accuracy_std": 0.01751533,
+      "macro_f1_std": 0.02529279,
+      "negative_f1_std": 0.04343183,
+      "log_loss_std": 0.02758986,
+      "roc_auc_std": 0.01026119,
+      "best_epoch_std": 2.04939015,
+      "train_seconds_std": 0.74829324
+    },
+    {
+      "вариант": "v2 подобранная",
+      "accuracy_mean": 0.75867769,
+      "macro_f1_mean": 0.70270462,
+      "negative_f1_mean": 0.63790834,
+      "log_loss_mean": 0.64878608,
+      "roc_auc_mean": 0.8513928,
+      "best_epoch_mean": 24.4,
+      "train_seconds_mean": 7.0015755,
+      "accuracy_std": 0.01382223,
+      "macro_f1_std": 0.02227403,
+      "negative_f1_std": 0.04087496,
+      "log_loss_std": 0.02096258,
+      "roc_auc_std": 0.00737352,
+      "best_epoch_std": 0.89442719,
+      "train_seconds_std": 0.45770457
+    },
+    {
+      "вариант": "v1 + веса классов",
+      "accuracy_mean": 0.69449036,
+      "macro_f1_mean": 0.66088128,
+      "negative_f1_mean": 0.61113229,
+      "log_loss_mean": 0.71857529,
+      "roc_auc_mean": 0.84378847,
+      "best_epoch_mean": 15.8,
+      "train_seconds_mean": 5.84295995,
+      "accuracy_std": 0.02123626,
+      "macro_f1_std": 0.01764979,
+      "negative_f1_std": 0.01350651,
+      "log_loss_std": 0.02691517,
+      "roc_auc_std": 0.01018576,
+      "best_epoch_std": 1.64316767,
+      "train_seconds_std": 0.55521772
+    },
+    {
+      "вариант": "v1 без замены чисел",
+      "accuracy_mean": 0.73498623,
+      "macro_f1_mean": 0.67071575,
+      "negative_f1_mean": 0.5957014,
+      "log_loss_mean": 0.67472537,
+      "roc_auc_mean": 0.8400806,
+      "best_epoch_mean": 16.0,
+      "train_seconds_mean": 6.2181971,
+      "accuracy_std": 0.01146648,
+      "macro_f1_std": 0.01181816,
+      "negative_f1_std": 0.02081361,
+      "log_loss_std": 0.01608002,
+      "roc_auc_std": 0.00367443,
+      "best_epoch_std": 1.22474487,
+      "train_seconds_std": 0.49333733
+    },
+    {
+      "вариант": "CNN",
+      "accuracy_mean": 0.74738292,
+      "macro_f1_mean": 0.68332516,
+      "negative_f1_mean": 0.60872473,
+      "log_loss_mean": 0.62470248,
+      "roc_auc_mean": 0.85027099,
+      "best_epoch_mean": 7.6,
+      "train_seconds_mean": 21.81467594,
+      "accuracy_std": 0.00345727,
+      "macro_f1_std": 0.01354847,
+      "negative_f1_std": 0.03827901,
+      "log_loss_std": 0.01145889,
+      "roc_auc_std": 0.00913362,
+      "best_epoch_std": 1.14017543,
+      "train_seconds_std": 2.58125003
+    },
+    {
+      "вариант": "BiLSTM",
+      "accuracy_mean": 0.73884298,
+      "macro_f1_mean": 0.66926274,
+      "negative_f1_mean": 0.59565113,
+      "log_loss_mean": 0.67495305,
+      "roc_auc_mean": 0.83277287,
+      "best_epoch_mean": 5.2,
+      "train_seconds_mean": 46.83097336,
+      "accuracy_std": 0.00986557,
+      "macro_f1_std": 0.00755637,
+      "negative_f1_std": 0.01154143,
+      "log_loss_std": 0.01848874,
+      "roc_auc_std": 0.00985757,
+      "best_epoch_std": 0.4472136,
+      "train_seconds_std": 4.6973347
+    },
+    {
+      "вариант": "v1 + GloVe",
+      "accuracy_mean": 0.7600551,
+      "macro_f1_mean": 0.69707571,
+      "negative_f1_mean": 0.58983914,
+      "log_loss_mean": 0.61885012,
+      "roc_auc_mean": 0.87040743,
+      "best_epoch_mean": 10.0,
+      "train_seconds_mean": 4.93127539,
+      "accuracy_std": 0.00545774,
+      "macro_f1_std": 0.01417582,
+      "negative_f1_std": 0.03747459,
+      "log_loss_std": 0.0050749,
+      "roc_auc_std": 0.00118651,
+      "best_epoch_std": 0.0,
+      "train_seconds_std": 0.13249999
+    },
+    {
+      "вариант": "CNN + GloVe",
+      "accuracy_mean": 0.80247934,
+      "macro_f1_mean": 0.75611347,
+      "negative_f1_mean": 0.68890654,
+      "log_loss_mean": 0.51806082,
+      "roc_auc_mean": 0.90814823,
+      "best_epoch_mean": 5.2,
+      "train_seconds_mean": 26.30444228,
+      "accuracy_std": 0.00770612,
+      "macro_f1_std": 0.01262798,
+      "negative_f1_std": 0.01991885,
+      "log_loss_std": 0.01050667,
+      "roc_auc_std": 0.00125338,
+      "best_epoch_std": 0.4472136,
+      "train_seconds_std": 1.63746185
+    },
+    {
+      "вариант": "BiLSTM + GloVe",
+      "accuracy_mean": 0.79063361,
+      "macro_f1_mean": 0.73839533,
+      "negative_f1_mean": 0.65281635,
+      "log_loss_mean": 0.56181945,
+      "roc_auc_mean": 0.89746645,
+      "best_epoch_mean": 4.8,
+      "train_seconds_mean": 54.67616284,
+      "accuracy_std": 0.00638679,
+      "macro_f1_std": 0.01413133,
+      "negative_f1_std": 0.03481881,
+      "log_loss_std": 0.00864378,
+      "roc_auc_std": 0.00811289,
+      "best_epoch_std": 1.09544512,
+      "train_seconds_std": 11.85726296
+    },
+    {
+      "вариант": "ELECTRA-small",
+      "accuracy_mean": 0.82552801,
+      "macro_f1_mean": 0.80515824,
+      "negative_f1_mean": 0.79511166,
+      "log_loss_mean": 0.44250921,
+      "roc_auc_mean": 0.93937929,
+      "best_epoch_mean": 3.0,
+      "train_seconds_mean": 559.96010035,
+      "accuracy_std": 0.00706832,
+      "macro_f1_std": 0.01490842,
+      "negative_f1_std": 0.02567857,
+      "log_loss_std": 0.00444937,
+      "roc_auc_std": 0.00253001,
+      "best_epoch_std": 0.0,
+      "train_seconds_std": 10.53540686
+    }
+  ],
+  "control": [
+    {
+      "вариант": "CNN",
+      "accuracy_mean": 0.74738292,
+      "macro_f1_mean": 0.68332516,
+      "negative_f1_mean": 0.60872473,
+      "log_loss_mean": 0.62470248,
+      "roc_auc_mean": 0.85027099,
+      "best_epoch_mean": 7.6,
+      "train_seconds_mean": 21.81467594,
+      "accuracy_std": 0.00345727,
+      "macro_f1_std": 0.01354847,
+      "negative_f1_std": 0.03827901,
+      "log_loss_std": 0.01145889,
+      "roc_auc_std": 0.00913362,
+      "best_epoch_std": 1.14017543,
+      "train_seconds_std": 2.58125003
+    },
+    {
+      "вариант": "CNN, случайные векторы × 0,1",
+      "accuracy_mean": 0.7815427,
+      "macro_f1_mean": 0.72625048,
+      "negative_f1_mean": 0.64882253,
+      "log_loss_mean": 0.58417904,
+      "roc_auc_mean": 0.8739281,
+      "best_epoch_mean": 4.2,
+      "train_seconds_mean": 18.31255325,
+      "accuracy_std": 0.00895846,
+      "macro_f1_std": 0.01559226,
+      "negative_f1_std": 0.03370562,
+      "log_loss_std": 0.01706347,
+      "roc_auc_std": 0.00833057,
+      "best_epoch_std": 0.4472136,
+      "train_seconds_std": 3.73431668
+    },
+    {
+      "вариант": "CNN, окно в 1 слово",
+      "accuracy_mean": 0.77575758,
+      "macro_f1_mean": 0.72192248,
+      "negative_f1_mean": 0.66035261,
+      "log_loss_mean": 0.58461396,
+      "roc_auc_mean": 0.8728058,
+      "best_epoch_mean": 12.2,
+      "train_seconds_mean": 21.71148401,
+      "accuracy_std": 0.00951311,
+      "macro_f1_std": 0.01526981,
+      "negative_f1_std": 0.0217555,
+      "log_loss_std": 0.01085527,
+      "roc_auc_std": 0.00989851,
+      "best_epoch_std": 2.28035085,
+      "train_seconds_std": 2.46047483
+    },
+    {
+      "вариант": "CNN + перемешанный GloVe",
+      "accuracy_mean": 0.76060606,
+      "macro_f1_mean": 0.69985146,
+      "negative_f1_mean": 0.6354498,
+      "log_loss_mean": 0.61261849,
+      "roc_auc_mean": 0.85905117,
+      "best_epoch_mean": 6.2,
+      "train_seconds_mean": 28.37507372,
+      "accuracy_std": 0.00910551,
+      "macro_f1_std": 0.01010191,
+      "negative_f1_std": 0.0080877,
+      "log_loss_std": 0.00938082,
+      "roc_auc_std": 0.00546769,
+      "best_epoch_std": 0.4472136,
+      "train_seconds_std": 2.93164902
+    },
+    {
+      "вариант": "CNN, окно в 1 слово + GloVe",
+      "accuracy_mean": 0.79504132,
+      "macro_f1_mean": 0.74534885,
+      "negative_f1_mean": 0.67207073,
+      "log_loss_mean": 0.53327636,
+      "roc_auc_mean": 0.89856032,
+      "best_epoch_mean": 5.4,
+      "train_seconds_mean": 16.64244011,
+      "accuracy_std": 0.0026495,
+      "macro_f1_std": 0.00446039,
+      "negative_f1_std": 0.01096715,
+      "log_loss_std": 0.00948557,
+      "roc_auc_std": 0.00335342,
+      "best_epoch_std": 0.54772256,
+      "train_seconds_std": 1.01443401
+    },
+    {
+      "вариант": "CNN + GloVe",
+      "accuracy_mean": 0.80247934,
+      "macro_f1_mean": 0.75611347,
+      "negative_f1_mean": 0.68890654,
+      "log_loss_mean": 0.51806082,
+      "roc_auc_mean": 0.90814823,
+      "best_epoch_mean": 5.2,
+      "train_seconds_mean": 26.30444228,
+      "accuracy_std": 0.00770612,
+      "macro_f1_std": 0.01262798,
+      "negative_f1_std": 0.01991885,
+      "log_loss_std": 0.01050667,
+      "roc_auc_std": 0.00125338,
+      "best_epoch_std": 0.4472136,
+      "train_seconds_std": 1.63746185
+    }
+  ],
+  "test": [
+    {
+      "вариант": "v1 базовая",
+      "test_accuracy_mean": 0.75454545,
+      "test_macro_f1_mean": 0.69198018,
+      "test_negative_f1_mean": 0.61990452,
+      "test_roc_auc_mean": 0.85798115,
+      "test_accuracy_std": 0.00990395,
+      "test_macro_f1_std": 0.01981811,
+      "test_negative_f1_std": 0.04262765,
+      "test_roc_auc_std": 0.00394416
+    },
+    {
+      "вариант": "v2 подобранная",
+      "test_accuracy_mean": 0.75922865,
+      "test_macro_f1_mean": 0.70041074,
+      "test_negative_f1_mean": 0.63600309,
+      "test_roc_auc_mean": 0.86444582,
+      "test_accuracy_std": 0.00611359,
+      "test_macro_f1_std": 0.0110853,
+      "test_negative_f1_std": 0.02493865,
+      "test_roc_auc_std": 0.00568517
+    },
+    {
+      "вариант": "v1 + веса классов",
+      "test_accuracy_mean": 0.71735537,
+      "test_macro_f1_mean": 0.67399564,
+      "test_negative_f1_mean": 0.61284896,
+      "test_roc_auc_mean": 0.85770034,
+      "test_accuracy_std": 0.00656261,
+      "test_macro_f1_std": 0.00940632,
+      "test_negative_f1_std": 0.01998369,
+      "test_roc_auc_std": 0.00388142
+    },
+    {
+      "вариант": "v1 без замены чисел",
+      "test_accuracy_mean": 0.74931129,
+      "test_macro_f1_mean": 0.68098207,
+      "test_negative_f1_mean": 0.60390813,
+      "test_roc_auc_mean": 0.85429012,
+      "test_accuracy_std": 0.01615157,
+      "test_macro_f1_std": 0.0211173,
+      "test_negative_f1_std": 0.03475556,
+      "test_roc_auc_std": 0.00763549
+    },
+    {
+      "вариант": "CNN",
+      "test_accuracy_mean": 0.75426997,
+      "test_macro_f1_mean": 0.69204377,
+      "test_negative_f1_mean": 0.63491114,
+      "test_roc_auc_mean": 0.8616937,
+      "test_accuracy_std": 0.00962218,
+      "test_macro_f1_std": 0.02145018,
+      "test_negative_f1_std": 0.04592831,
+      "test_roc_auc_std": 0.00397125
+    },
+    {
+      "вариант": "BiLSTM",
+      "test_accuracy_mean": 0.73911846,
+      "test_macro_f1_mean": 0.6686221,
+      "test_negative_f1_mean": 0.60091581,
+      "test_roc_auc_mean": 0.84375053,
+      "test_accuracy_std": 0.01420136,
+      "test_macro_f1_std": 0.02033771,
+      "test_negative_f1_std": 0.04943472,
+      "test_roc_auc_std": 0.0135821
+    },
+    {
+      "вариант": "v1 + GloVe",
+      "test_accuracy_mean": 0.75482094,
+      "test_macro_f1_mean": 0.69107939,
+      "test_negative_f1_mean": 0.60220505,
+      "test_roc_auc_mean": 0.87310517,
+      "test_accuracy_std": 0.00688705,
+      "test_macro_f1_std": 0.00754503,
+      "test_negative_f1_std": 0.01566872,
+      "test_roc_auc_std": 0.00132568
+    },
+    {
+      "вариант": "CNN + GloVe",
+      "test_accuracy_mean": 0.7892562,
+      "test_macro_f1_mean": 0.74851412,
+      "test_negative_f1_mean": 0.74288981,
+      "test_roc_auc_mean": 0.90886209,
+      "test_accuracy_std": 0.00477149,
+      "test_macro_f1_std": 0.00725366,
+      "test_negative_f1_std": 0.00886131,
+      "test_roc_auc_std": 0.00292305
+    },
+    {
+      "вариант": "BiLSTM + GloVe",
+      "test_accuracy_mean": 0.77713499,
+      "test_macro_f1_mean": 0.73048545,
+      "test_negative_f1_mean": 0.69842857,
+      "test_roc_auc_mean": 0.89428635,
+      "test_accuracy_std": 0.00562888,
+      "test_macro_f1_std": 0.01226154,
+      "test_negative_f1_std": 0.01164037,
+      "test_roc_auc_std": 0.00527524
+    },
+    {
+      "вариант": "ELECTRA-small",
+      "test_accuracy_mean": 0.84940312,
+      "test_macro_f1_mean": 0.8304071,
+      "test_negative_f1_mean": 0.82110555,
+      "test_roc_auc_mean": 0.9435056,
+      "test_accuracy_std": 0.00483731,
+      "test_macro_f1_std": 0.00418844,
+      "test_negative_f1_std": 0.02249084,
+      "test_roc_auc_std": 0.01008014
+    },
+    {
+      "вариант": "CNN, случайные векторы × 0,1",
+      "test_accuracy_mean": 0.77300275,
+      "test_macro_f1_mean": 0.71782866,
+      "test_negative_f1_mean": 0.66906206,
+      "test_roc_auc_mean": 0.87842712,
+      "test_accuracy_std": 0.0059564,
+      "test_macro_f1_std": 0.01310443,
+      "test_negative_f1_std": 0.04058429,
+      "test_roc_auc_std": 0.00504604
+    },
+    {
+      "вариант": "CNN, окно в 1 слово",
+      "test_accuracy_mean": 0.77162534,
+      "test_macro_f1_mean": 0.71926456,
+      "test_negative_f1_mean": 0.67963961,
+      "test_roc_auc_mean": 0.8727778,
+      "test_accuracy_std": 0.0150699,
+      "test_macro_f1_std": 0.02549014,
+      "test_negative_f1_std": 0.03552394,
+      "test_roc_auc_std": 0.00412495
+    },
+    {
+      "вариант": "CNN + перемешанный GloVe",
+      "test_accuracy_mean": 0.77107438,
+      "test_macro_f1_mean": 0.71288632,
+      "test_negative_f1_mean": 0.67595207,
+      "test_roc_auc_mean": 0.87564675,
+      "test_accuracy_std": 0.00756949,
+      "test_macro_f1_std": 0.01105366,
+      "test_negative_f1_std": 0.01364409,
+      "test_roc_auc_std": 0.0038887
+    },
+    {
+      "вариант": "CNN, окно в 1 слово + GloVe",
+      "test_accuracy_mean": 0.78099174,
+      "test_macro_f1_mean": 0.73551301,
+      "test_negative_f1_mean": 0.72780474,
+      "test_roc_auc_mean": 0.89806208,
+      "test_accuracy_std": 0.00837846,
+      "test_macro_f1_std": 0.01270278,
+      "test_negative_f1_std": 0.02267347,
+      "test_roc_auc_std": 0.0030022
+    }
+  ],
+  "electra_interval": 0.02601672770845132,
+  "new_seeds": {
+    "v1 базовая": 0.668953,
+    "v2 подобранная": 0.688159
+  },
+  "final": {
+    "v1": {
+      "accuracy": 0.7424242424242424,
+      "macro_f1": 0.6737260029942957,
+      "log_loss": 0.6503660859585843,
+      "roc_auc": 0.85330787331073,
+      "per_class": {
+        "negative": {
+          "precision": 0.684931506849315,
+          "recall": 0.5494505494505495,
+          "f1": 0.6097560975609756,
+          "support": 91
+        },
+        "neutral": {
+          "precision": 0.7768762677484787,
+          "recall": 0.888631090487239,
+          "f1": 0.829004329004329,
+          "support": 431
+        },
+        "positive": {
+          "precision": 0.6625,
+          "recall": 0.5196078431372549,
+          "f1": 0.5824175824175825,
+          "support": 204
+        }
+      },
+      "confusion": [
+        [
+          50,
+          24,
+          17
+        ],
+        [
+          11,
+          383,
+          37
+        ],
+        [
+          12,
+          86,
+          106
+        ]
+      ]
+    },
+    "cnn_glove": {
+      "accuracy": 0.7865013774104683,
+      "macro_f1": 0.7466172448337199,
+      "log_loss": 0.4975199950308712,
+      "roc_auc": 0.9128320628606118,
+      "per_class": {
+        "negative": {
+          "precision": 0.7586206896551724,
+          "recall": 0.7252747252747253,
+          "f1": 0.7415730337078652,
+          "support": 91
+        },
+        "neutral": {
+          "precision": 0.8004115226337448,
+          "recall": 0.9025522041763341,
+          "f1": 0.8484187568157033,
+          "support": 431
+        },
+        "positive": {
+          "precision": 0.7581699346405228,
+          "recall": 0.5686274509803921,
+          "f1": 0.6498599439775911,
+          "support": 204
+        }
+      },
+      "confusion": [
+        [
+          66,
+          18,
+          7
+        ],
+        [
+          12,
+          389,
+          30
+        ],
+        [
+          9,
+          79,
+          116
+        ]
+      ]
+    },
+    "electra": {
+      "accuracy": 0.8443526170798898,
+      "macro_f1": 0.8271346335862465,
+      "log_loss": 0.42970329237036525,
+      "roc_auc": 0.9318907780808298,
+      "per_class": {
+        "negative": {
+          "precision": 0.8163265306122449,
+          "recall": 0.8791208791208791,
+          "f1": 0.8465608465608465,
+          "support": 91
+        },
+        "neutral": {
+          "precision": 0.8543478260869565,
+          "recall": 0.9118329466357309,
+          "f1": 0.8821548821548821,
+          "support": 431
+        },
+        "positive": {
+          "precision": 0.8333333333333334,
+          "recall": 0.6862745098039216,
+          "f1": 0.7526881720430108,
+          "support": 204
+        }
+      },
+      "confusion": [
+        [
+          80,
+          10,
+          1
+        ],
+        [
+          11,
+          393,
+          27
+        ],
+        [
+          7,
+          57,
+          140
+        ]
+      ]
+    }
+  },
+  "significance": [
+    {
+      "сравнение": "v1 базовая → CNN + GloVe",
+      "b (стало хуже)": 35,
+      "c (стало лучше)": 67,
+      "p-значение": 0.001993
+    },
+    {
+      "сравнение": "v1 базовая → ELECTRA-small",
+      "b (стало хуже)": 30,
+      "c (стало лучше)": 104,
+      "p-значение": 0.0
+    },
+    {
+      "сравнение": "CNN + GloVe → ELECTRA-small",
+      "b (стало хуже)": 27,
+      "c (стало лучше)": 69,
+      "p-значение": 2.1e-05
+    },
+    {
+      "сравнение": "TF-IDF → CNN + GloVe",
+      "b (стало хуже)": 42,
+      "c (стало лучше)": 48,
+      "p-значение": 0.598412
+    },
+    {
+      "сравнение": "TF-IDF → ELECTRA-small",
+      "b (стало хуже)": 38,
+      "c (стало лучше)": 86,
+      "p-значение": 1.9e-05
+    }
+  ],
+  "similar": {
+    "count": 98,
+    "nearly_same": 25,
+    "accuracy": [
+      {
+        "модель": "v1 базовая",
+        "все": 0.7424,
+        "без похожих": 0.7261
+      },
+      {
+        "модель": "CNN + GloVe",
+        "все": 0.7865,
+        "без похожих": 0.7723
+      },
+      {
+        "модель": "ELECTRA-small",
+        "все": 0.8444,
+        "без похожих": 0.8296
+      }
+    ]
+  },
+  "agreement": [
+    {
+      "index": "51–66 %",
+      "v1 базовая": 0.5584,
+      "CNN + GloVe": 0.5584,
+      "ELECTRA-small": 0.6104,
+      "предложений": 77
+    },
+    {
+      "index": "67–75 %",
+      "v1 базовая": 0.5678,
+      "CNN + GloVe": 0.6186,
+      "ELECTRA-small": 0.678,
+      "предложений": 118
+    },
+    {
+      "index": "76–99 %",
+      "v1 базовая": 0.7308,
+      "CNN + GloVe": 0.7747,
+      "ELECTRA-small": 0.8297,
+      "предложений": 182
+    },
+    {
+      "index": "100 %",
+      "v1 базовая": 0.8481,
+      "CNN + GloVe": 0.8997,
+      "ELECTRA-small": 0.9599,
+      "предложений": 349
+    }
+  ],
+  "best": "ELECTRA-small",
+  "mistakes": [
+    {
+      "text": "According to the Latvian business register , Uponor Latvia closed in red with LVL 99,000 EUR 139,538.17 USD 194,556.48 on turnover of LVL 2.346 mn for 2009 .",
+      "true": "negative",
+      "predicted": "neutral",
+      "confidence": 0.9739999771118164,
+      "agreement": 66
+    },
+    {
+      "text": "Repeats sees 2008 EBITA above 18 pct of sales .",
+      "true": "positive",
+      "predicted": "neutral",
+      "confidence": 0.9739999771118164,
+      "agreement": 66
+    },
+    {
+      "text": "Etteplan targets to employ at least 20 people in Borlänge .",
+      "true": "positive",
+      "predicted": "neutral",
+      "confidence": 0.9739999771118164,
+      "agreement": 66
+    },
+    {
+      "text": "The circuit 's overall production rate on a weekly basis is now in excess of an average of 40,000 tonnes per day , with volumes in excess of 50,000 tonnes per day being reached on individual days .",
+      "true": "positive",
+      "predicted": "neutral",
+      "confidence": 0.9729999899864197,
+      "agreement": 50
+    },
+    {
+      "text": "Finnish food company Raisio Oyj HEL : RAIVV said today it will buy British snacks and confectionery company Big Bear Group plc for an enterprise value of EUR 95.3 million USD 129.9 m .",
+      "true": "positive",
+      "predicted": "neutral",
+      "confidence": 0.9710000157356262,
+      "agreement": 50
+    },
+    {
+      "text": "`` Those uncertainties cloud the long-term outlook . ''",
+      "true": "negative",
+      "predicted": "neutral",
+      "confidence": 0.9700000286102295,
+      "agreement": 100
+    },
+    {
+      "text": "According to Swedish authorities , traces of the very toxic osmium tetroxide have been found on the coast of Perämeri , the Northernmost part of the Gulf of Bothnia .",
+      "true": "negative",
+      "predicted": "neutral",
+      "confidence": 0.9679999947547913,
+      "agreement": 66
+    },
+    {
+      "text": "About Marubeni Marubeni Corporation TSE : 8002 ; ADR : MARUY was established in 1858 , and is a core company of Marubeni Group , one of Japan 's leading general trading houses .",
+      "true": "positive",
+      "predicted": "neutral",
+      "confidence": 0.9670000076293945,
+      "agreement": 50
+    }
+  ],
+  "handmade": [
+    {
+      "предложение": "Operating profit fell to EUR 2.1 mn from EUR 5.3 mn a year earlier .",
+      "ожидается": "negative",
+      "v1 базовая": "negative",
+      "CNN + GloVe": "negative",
+      "ELECTRA-small": "negative"
+    },
+    {
+      "предложение": "Operating profit rose to EUR 5.3 mn from EUR 2.1 mn a year earlier .",
+      "ожидается": "positive",
+      "v1 базовая": "positive",
+      "CNN + GloVe": "positive",
+      "ELECTRA-small": "positive"
+    },
+    {
+      "предложение": "The company 's net loss narrowed to EUR 0.4 mn from EUR 1.2 mn .",
+      "ожидается": "positive",
+      "v1 базовая": "positive",
+      "CNN + GloVe": "positive",
+      "ELECTRA-small": "positive"
+    },
+    {
+      "предложение": "The company 's net loss widened to EUR 1.2 mn from EUR 0.4 mn .",
+      "ожидается": "negative",
+      "v1 базовая": "positive",
+      "CNN + GloVe": "negative",
+      "ELECTRA-small": "positive"
+    },
+    {
+      "предложение": "The company won a EUR 30 mn order from a German customer .",
+      "ожидается": "positive",
+      "v1 базовая": "positive",
+      "CNN + GloVe": "positive",
+      "ELECTRA-small": "positive"
+    },
+    {
+      "предложение": "The annual general meeting will be held in Helsinki on 25 March .",
+      "ожидается": "neutral",
+      "v1 базовая": "neutral",
+      "CNN + GloVe": "neutral",
+      "ELECTRA-small": "neutral"
+    },
+    {
+      "предложение": "Net sales did not increase in the third quarter .",
+      "ожидается": "negative",
+      "v1 базовая": "positive",
+      "CNN + GloVe": "positive",
+      "ELECTRA-small": "positive"
+    }
+  ],
+  "negation": {
+    "train": {
+      "negative": 8,
+      "neutral": 63,
+      "positive": 4
+    },
+    "test": {
+      "negative": 1,
+      "neutral": 16,
+      "positive": 0
+    }
+  },
+  "electra_history": [
+    {
+      "epoch": 1,
+      "seconds": 148.3281078660002,
+      "train_loss": 0.8751981275301453,
+      "validation_loss": 0.6846864149317011,
+      "validation_accuracy": 0.7052341597796143,
+      "validation_macro_f1": 0.4660424156285707,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "seconds": 140.5338699949998,
+      "train_loss": 0.5681701284210169,
+      "validation_loss": 0.5047848595072454,
+      "validation_accuracy": 0.790633608815427,
+      "validation_macro_f1": 0.7781430866961455,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "seconds": 139.48573216400018,
+      "train_loss": 0.35132794029323766,
+      "validation_loss": 0.44467405447392266,
+      "validation_accuracy": 0.8195592286501377,
+      "validation_macro_f1": 0.7919899052073439,
+      "best": true
+    },
+    {
+      "epoch": 4,
+      "seconds": 142.3395876200002,
+      "train_loss": 0.2467105624664478,
+      "validation_loss": 0.4563027708163897,
+      "validation_accuracy": 0.8278236914600551,
+      "validation_macro_f1": 0.8113885081627723,
+      "best": false
+    }
+  ],
+  "cnn_glove_history": [
+    {
+      "epoch": 1,
+      "seconds": 2.3926155120007024,
+      "train_loss": 0.7186844402453014,
+      "train_accuracy": 0.699468085106383,
+      "train_macro_f1": 0.47898203170070547,
+      "validation_loss": 0.7700789035516008,
+      "validation_accuracy": 0.6763085399449036,
+      "validation_macro_f1": 0.46513577609824824,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "seconds": 2.3733731810007157,
+      "train_loss": 0.557891223165724,
+      "train_accuracy": 0.765661938534279,
+      "train_macro_f1": 0.6660223072339114,
+      "validation_loss": 0.6687126934692551,
+      "validation_accuracy": 0.7258953168044077,
+      "validation_macro_f1": 0.5981143183302912,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "seconds": 2.5762955479985976,
+      "train_loss": 0.39637942263420595,
+      "train_accuracy": 0.8702718676122931,
+      "train_macro_f1": 0.8281937926319447,
+      "validation_loss": 0.5645704318669217,
+      "validation_accuracy": 0.7837465564738292,
+      "validation_macro_f1": 0.7317526492846117,
+      "best": true
+    },
+    {
+      "epoch": 4,
+      "seconds": 2.726871699000185,
+      "train_loss": 0.28588037675435946,
+      "train_accuracy": 0.9060283687943262,
+      "train_macro_f1": 0.8835533296921708,
+      "validation_loss": 0.521429271737406,
+      "validation_accuracy": 0.7961432506887053,
+      "validation_macro_f1": 0.7496880441532614,
+      "best": true
+    },
+    {
+      "epoch": 5,
+      "seconds": 2.742439852001553,
+      "train_loss": 0.20956108453144137,
+      "train_accuracy": 0.941193853427896,
+      "train_macro_f1": 0.927559955190782,
+      "validation_loss": 0.5189310671869388,
+      "validation_accuracy": 0.8099173553719008,
+      "validation_macro_f1": 0.7722310429598984,
+      "best": true
+    },
+    {
+      "epoch": 6,
+      "seconds": 3.1793681839990313,
+      "train_loss": 0.14867958426475525,
+      "train_accuracy": 0.9722222222222222,
+      "train_macro_f1": 0.9648655676569659,
+      "validation_loss": 0.5229084066451417,
+      "validation_accuracy": 0.7975206611570248,
+      "validation_macro_f1": 0.7548265923588172,
+      "best": false
+    },
+    {
+      "epoch": 7,
+      "seconds": 3.2078558129996964,
+      "train_loss": 0.10468121658543887,
+      "train_accuracy": 0.9769503546099291,
+      "train_macro_f1": 0.9718388219528019,
+      "validation_loss": 0.5484039336853448,
+      "validation_accuracy": 0.800275482093664,
+      "validation_macro_f1": 0.750609630023424,
+      "best": false
+    },
+    {
+      "epoch": 8,
+      "seconds": 2.9659394079990307,
+      "train_loss": 0.07190455265572167,
+      "train_accuracy": 0.9902482269503546,
+      "train_macro_f1": 0.9866146427095526,
+      "validation_loss": 0.5828017416735983,
+      "validation_accuracy": 0.8044077134986226,
+      "validation_macro_f1": 0.7590094819005709,
+      "best": false
+    },
+    {
+      "epoch": 9,
+      "seconds": 2.9116135210006178,
+      "train_loss": 0.05031653291966334,
+      "train_accuracy": 0.9946808510638298,
+      "train_macro_f1": 0.9918652889143557,
+      "validation_loss": 0.5882388734292064,
+      "validation_accuracy": 0.8154269972451791,
+      "validation_macro_f1": 0.7819268499290316,
+      "best": false
+    },
+    {
+      "epoch": 10,
+      "seconds": 2.7381242999999813,
+      "train_loss": 0.036080402236246895,
+      "train_accuracy": 0.9970449172576832,
+      "train_macro_f1": 0.995261089652621,
+      "validation_loss": 0.6104587685963339,
+      "validation_accuracy": 0.8099173553719008,
+      "validation_macro_f1": 0.7730255515052454,
+      "best": false
+    }
+  ],
+  "facts": {
+    "glove_found": 0.9357601713062098,
+    "cosine": {
+      "fell – dropped": 0.8705644607543945,
+      "fell – rose": 0.8830872178077698
+    },
+    "electra": {
+      "layers": 12,
+      "heads": 4,
+      "hidden_size": 256,
+      "embedding_size": 128,
+      "vocabulary_size": 30522,
+      "parameters": 13549571
+    },
+    "electra_single_milliseconds": 17.871690999527345,
+    "rate_probe": {
+      "learning_rate": 0.0003,
+      "history": [
+        {
+          "epoch": 1,
+          "seconds": 142.41628966499957,
+          "train_loss": 0.8550503269436793,
+          "validation_loss": 0.6664057262974875,
+          "validation_accuracy": 0.7011019283746557,
+          "validation_macro_f1": 0.4586775679185968,
+          "best": true
+        },
+        {
+          "epoch": 2,
+          "seconds": 151.41168089500025,
+          "train_loss": 0.6396457603637208,
+          "validation_loss": 0.5664459154114008,
+          "validation_accuracy": 0.7837465564738292,
+          "validation_macro_f1": 0.7372645629224577,
+          "best": true
+        },
+        {
+          "epoch": 3,
+          "seconds": 141.12887112800126,
+          "train_loss": 0.4384525984032498,
+          "validation_loss": 0.4789735091596591,
+          "validation_accuracy": 0.8195592286501377,
+          "validation_macro_f1": 0.7825931166892266,
+          "best": true
+        },
+        {
+          "epoch": 4,
+          "seconds": 142.45942496299904,
+          "train_loss": 0.28777750720650874,
+          "validation_loss": 0.4747803474962793,
+          "validation_accuracy": 0.8264462809917356,
+          "validation_macro_f1": 0.8006496364964121,
+          "best": true
+        }
+      ]
+    }
+  }
+}

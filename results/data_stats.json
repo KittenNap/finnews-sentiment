@@ -1,0 +1,264 @@
+{
+  "source_rows": 4846,
+  "class_counts": {
+    "negative": 604,
+    "neutral": 2879,
+    "positive": 1363
+  },
+  "agreement": {
+    "50": {
+      "negative": 90,
+      "neutral": 344,
+      "positive": 195
+    },
+    "66": {
+      "negative": 94,
+      "neutral": 388,
+      "positive": 281
+    },
+    "75": {
+      "negative": 117,
+      "neutral": 756,
+      "positive": 317
+    },
+    "100": {
+      "negative": 303,
+      "neutral": 1391,
+      "positive": 570
+    }
+  },
+  "cleaning": {
+    "rows_before": 4846,
+    "repaired_rows": 86,
+    "repaired_letters": 122,
+    "conflicting_texts": 2,
+    "conflicting_rows": 4,
+    "duplicate_rows": 6,
+    "rows_after": 4836
+  },
+  "splits": {
+    "train": {
+      "negative": 422,
+      "neutral": 2009,
+      "positive": 953,
+      "всего": 3384
+    },
+    "validation": {
+      "negative": 91,
+      "neutral": 431,
+      "positive": 204,
+      "всего": 726
+    },
+    "test": {
+      "negative": 91,
+      "neutral": 431,
+      "positive": 204,
+      "всего": 726
+    }
+  },
+  "tokens": {
+    "median_length": 22.0,
+    "p95_length": 44.0,
+    "p99_length": 52.0,
+    "max_length": 119,
+    "share_longer_than_64": 0.0008865248226950354,
+    "number_token_share": 0.05938561457205778,
+    "types_without_number_token": 9076,
+    "types_with_number_token": 7785
+  },
+  "vocabulary": {
+    "порог": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "словарь": [
+      7787,
+      3738,
+      2589,
+      2047,
+      1703
+    ],
+    "покрытие проверки": [
+      0.9451,
+      0.9155,
+      0.8942,
+      0.8783,
+      0.862
+    ]
+  },
+  "class_words": {
+    "negative": {
+      "word": [
+        "decreased",
+        "fell",
+        "down",
+        "lower",
+        "cut",
+        "off",
+        "items",
+        "negative",
+        "scanfil",
+        "half",
+        "non-recurring",
+        "excluding"
+      ],
+      "share": [
+        0.841,
+        0.833,
+        0.825,
+        0.69,
+        0.688,
+        0.682,
+        0.6,
+        0.6,
+        0.588,
+        0.553,
+        0.522,
+        0.5
+      ]
+    },
+    "positive": {
+      "word": [
+        "won",
+        "grew",
+        "rose",
+        "positive",
+        "awarded",
+        "increased",
+        "respectively",
+        "year-on-year",
+        "savings",
+        "strong",
+        "signed",
+        "demand"
+      ],
+      "share": [
+        1.0,
+        0.96,
+        0.92,
+        0.9,
+        0.889,
+        0.851,
+        0.85,
+        0.808,
+        0.789,
+        0.778,
+        0.766,
+        0.75
+      ]
+    }
+  },
+  "same_as_train": {
+    "validation": 11,
+    "test": 6
+  },
+  "rare_words": {
+    "total": 4049,
+    "capitalized": 1610
+  },
+  "topics": [
+    {
+      "тема": "сравнение с прошлым периодом",
+      "negative": 50,
+      "neutral": 22,
+      "positive": 88,
+      "слова": "period, corresponding, compared, increased, loss, profit, net, respectively"
+    },
+    {
+      "тема": "операционная прибыль",
+      "negative": 51,
+      "neutral": 36,
+      "positive": 49,
+      "слова": "profit, operating, totaled, rose, totalled, improved, decreased, items"
+    },
+    {
+      "тема": "итоги квартала и года",
+      "negative": 70,
+      "neutral": 125,
+      "positive": 113,
+      "слова": "quarter, year, second, earlier, loss, fourth, fell, financial"
+    },
+    {
+      "тема": "продажи",
+      "negative": 56,
+      "neutral": 128,
+      "positive": 112,
+      "слова": "sales, net, increase, expects, approximately, increased, expected, employs"
+    },
+    {
+      "тема": "доля рынка, прибыль на акцию",
+      "negative": 29,
+      "neutral": 108,
+      "positive": 62,
+      "слова": "share, earnings, eps, market, loss, diluted, amounted, rose"
+    },
+    {
+      "тема": "заказы, контракты, инвестиции",
+      "negative": 21,
+      "neutral": 175,
+      "positive": 63,
+      "слова": "value, total, order, contract, orders, investment, deal, estimated"
+    },
+    {
+      "тема": "услуги, продукты, рынки",
+      "negative": 102,
+      "neutral": 1117,
+      "positive": 416,
+      "слова": "new, services, business, mobile, market, customers, operations, solutions"
+    },
+    {
+      "тема": "акции и капитал",
+      "negative": 40,
+      "neutral": 271,
+      "positive": 46,
+      "слова": "shares, capital, number, rights, voting, new, stock, pct"
+    }
+  ],
+  "without_topic": 34,
+  "preparation_steps": {
+    "raw": "Clothing chain Sepp+ñl+ñ 's net sales increased by 7.0 % to EUR 30.8 mn .",
+    "fixed": "Clothing chain Seppälä 's net sales increased by 7.0 % to EUR 30.8 mn .",
+    "tokens": [
+      "clothing",
+      "chain",
+      "seppälä",
+      "'s",
+      "net",
+      "sales",
+      "increased",
+      "by",
+      "<num>",
+      "%",
+      "to",
+      "eur",
+      "<num>",
+      "mn",
+      "."
+    ],
+    "ids": [
+      896,
+      420,
+      1,
+      13,
+      40,
+      36,
+      94,
+      21,
+      2,
+      34,
+      8,
+      11,
+      2,
+      22,
+      4
+    ],
+    "shape": [
+      1,
+      64
+    ],
+    "zeros": 49
+  }
+}

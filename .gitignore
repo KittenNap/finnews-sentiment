@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# веса дообученного трансформера (~55 МБ) в репозиторий не входят
+models/electra*/

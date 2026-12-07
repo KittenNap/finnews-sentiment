@@ -1,0 +1,1077 @@
+{
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "trainings": 126,
+  "variants": 42,
+  "top": [
+    {
+      "embedding_dim": 64,
+      "hidden_size": 64,
+      "hidden_layers": 0,
+      "activation": "relu",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "accuracy_mean": 0.764,
+      "macro_f1_mean": 0.7124,
+      "macro_f1_std": 0.0195,
+      "best_epoch_mean": 24.66667,
+      "train_seconds_mean": 6.33204,
+      "parameters": 239427
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 64,
+      "hidden_layers": 1,
+      "activation": "relu",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "accuracy_mean": 0.75941,
+      "macro_f1_mean": 0.70878,
+      "macro_f1_std": 0.01163,
+      "best_epoch_mean": 18.0,
+      "train_seconds_mean": 6.59591,
+      "parameters": 243587
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 64,
+      "hidden_layers": 1,
+      "activation": "relu",
+      "residual": false,
+      "dropout": 0.4,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "accuracy_mean": 0.75803,
+      "macro_f1_mean": 0.70626,
+      "macro_f1_std": 0.01427,
+      "best_epoch_mean": 23.0,
+      "train_seconds_mean": 6.91141,
+      "parameters": 243587
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 64,
+      "hidden_layers": 1,
+      "activation": "tanh",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "accuracy_mean": 0.7562,
+      "macro_f1_mean": 0.70332,
+      "macro_f1_std": 0.01409,
+      "best_epoch_mean": 16.66667,
+      "train_seconds_mean": 7.33117,
+      "parameters": 243587
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 64,
+      "hidden_layers": 1,
+      "activation": "gelu",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "accuracy_mean": 0.75758,
+      "macro_f1_mean": 0.7026,
+      "macro_f1_std": 0.00792,
+      "best_epoch_mean": 16.33333,
+      "train_seconds_mean": 7.96116,
+      "parameters": 243587
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 64,
+      "hidden_layers": 1,
+      "activation": "relu",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 64,
+      "accuracy_mean": 0.75666,
+      "macro_f1_mean": 0.70102,
+      "macro_f1_std": 0.01564,
+      "best_epoch_mean": 22.66667,
+      "train_seconds_mean": 3.77634,
+      "parameters": 243587
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 128,
+      "hidden_layers": 1,
+      "activation": "relu",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "accuracy_mean": 0.75528,
+      "macro_f1_mean": 0.69929,
+      "macro_f1_std": 0.03417,
+      "best_epoch_mean": 17.0,
+      "train_seconds_mean": 5.32895,
+      "parameters": 247939
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 64,
+      "hidden_layers": 1,
+      "activation": "relu",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 16,
+      "accuracy_mean": 0.75803,
+      "macro_f1_mean": 0.69875,
+      "macro_f1_std": 0.02294,
+      "best_epoch_mean": 12.66667,
+      "train_seconds_mean": 7.70019,
+      "parameters": 243587
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 256,
+      "hidden_layers": 1,
+      "activation": "relu",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "accuracy_mean": 0.75482,
+      "macro_f1_mean": 0.69831,
+      "macro_f1_std": 0.01247,
+      "best_epoch_mean": 16.0,
+      "train_seconds_mean": 5.3317,
+      "parameters": 256643
+    },
+    {
+      "embedding_dim": 64,
+      "hidden_size": 32,
+      "hidden_layers": 1,
+      "activation": "relu",
+      "residual": false,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "accuracy_mean": 0.75161,
+      "macro_f1_mean": 0.69759,
+      "macro_f1_std": 0.03646,
+      "best_epoch_mean": 19.66667,
+      "train_seconds_mean": 5.78839,
+      "parameters": 241411
+    }
+  ],
+  "grid_a": {
+    "rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "columns": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "macro_f1": [
+      [
+        null,
+        0.7124,
+        null,
+        null
+      ],
+      [
+        0.6976,
+        0.7088,
+        0.6993,
+        0.6983
+      ],
+      [
+        0.6478,
+        0.6757,
+        0.682,
+        0.6753
+      ],
+      [
+        0.4512,
+        0.4661,
+        0.6623,
+        0.6452
+      ]
+    ],
+    "macro_f1_std": [
+      [
+        null,
+        0.0195,
+        null,
+        null
+      ],
+      [
+        0.0365,
+        0.0116,
+        0.0342,
+        0.0125
+      ],
+      [
+        0.057,
+        0.0241,
+        0.0176,
+        0.0284
+      ],
+      [
+        0.0085,
+        0.0175,
+        0.0372,
+        0.0235
+      ]
+    ]
+  },
+  "grid_b": {
+    "rows": [
+      "relu",
+      "tanh",
+      "gelu",
+      "sigmoid"
+    ],
+    "columns": [
+      1,
+      2,
+      3
+    ],
+    "macro_f1": [
+      [
+        0.7088,
+        0.6757,
+        0.4661
+      ],
+      [
+        0.7033,
+        0.6737,
+        0.6926
+      ],
+      [
+        0.7026,
+        0.6926,
+        0.6196
+      ],
+      [
+        0.6646,
+        0.4546,
+        0.4576
+      ]
+    ],
+    "accuracy": [
+      [
+        0.7594,
+        0.7374,
+        0.6832
+      ],
+      [
+        0.7562,
+        0.7365,
+        0.7489
+      ],
+      [
+        0.7576,
+        0.7516,
+        0.7227
+      ],
+      [
+        0.7374,
+        0.6869,
+        0.6901
+      ]
+    ]
+  },
+  "patience": [
+    {
+      "H": 32,
+      "seed": 1,
+      "эпоха весов": 11,
+      "macro-F1 этих весов": 0.4436,
+      "эпоха лучшей macro-F1": 19,
+      "лучшая macro-F1": 0.4706
+    },
+    {
+      "H": 32,
+      "seed": 2,
+      "эпоха весов": 13,
+      "macro-F1 этих весов": 0.4603,
+      "эпоха лучшей macro-F1": 25,
+      "лучшая macro-F1": 0.475
+    },
+    {
+      "H": 32,
+      "seed": 3,
+      "эпоха весов": 12,
+      "macro-F1 этих весов": 0.4496,
+      "эпоха лучшей macro-F1": 26,
+      "лучшая macro-F1": 0.4569
+    },
+    {
+      "H": 64,
+      "seed": 1,
+      "эпоха весов": 22,
+      "macro-F1 этих весов": 0.6033,
+      "эпоха лучшей macro-F1": 31,
+      "лучшая macro-F1": 0.6936
+    },
+    {
+      "H": 64,
+      "seed": 2,
+      "эпоха весов": 13,
+      "macro-F1 этих весов": 0.4796,
+      "эпоха лучшей macro-F1": 26,
+      "лучшая macro-F1": 0.7065
+    },
+    {
+      "H": 64,
+      "seed": 3,
+      "эпоха весов": 10,
+      "macro-F1 этих весов": 0.4463,
+      "эпоха лучшей macro-F1": 24,
+      "лучшая macro-F1": 0.6423
+    }
+  ],
+  "skip": [
+    {
+      "hidden_layers": 2,
+      "hidden_size": 32,
+      "macro_f1_mean_без": 0.6478,
+      "macro_f1_mean_с": 0.6862,
+      "разница": 0.0385
+    },
+    {
+      "hidden_layers": 2,
+      "hidden_size": 64,
+      "macro_f1_mean_без": 0.6757,
+      "macro_f1_mean_с": 0.6822,
+      "разница": 0.0066
+    },
+    {
+      "hidden_layers": 2,
+      "hidden_size": 128,
+      "macro_f1_mean_без": 0.682,
+      "macro_f1_mean_с": 0.6754,
+      "разница": -0.0065
+    },
+    {
+      "hidden_layers": 2,
+      "hidden_size": 256,
+      "macro_f1_mean_без": 0.6753,
+      "macro_f1_mean_с": 0.6845,
+      "разница": 0.0091
+    },
+    {
+      "hidden_layers": 3,
+      "hidden_size": 32,
+      "macro_f1_mean_без": 0.4512,
+      "macro_f1_mean_с": 0.6755,
+      "разница": 0.2243
+    },
+    {
+      "hidden_layers": 3,
+      "hidden_size": 64,
+      "macro_f1_mean_без": 0.4661,
+      "macro_f1_mean_с": 0.6695,
+      "разница": 0.2034
+    },
+    {
+      "hidden_layers": 3,
+      "hidden_size": 128,
+      "macro_f1_mean_без": 0.6623,
+      "macro_f1_mean_с": 0.6853,
+      "разница": 0.023
+    },
+    {
+      "hidden_layers": 3,
+      "hidden_size": 256,
+      "macro_f1_mean_без": 0.6452,
+      "macro_f1_mean_с": 0.6607,
+      "разница": 0.0155
+    }
+  ],
+  "factors": {
+    "embedding_dim": [
+      {
+        "embedding_dim": 32,
+        "accuracy_mean": 0.73278,
+        "macro_f1_mean": 0.66506,
+        "macro_f1_std": 0.01506,
+        "best_epoch_mean": 23.33333,
+        "train_seconds_mean": 7.03003
+      },
+      {
+        "embedding_dim": 64,
+        "accuracy_mean": 0.75941,
+        "macro_f1_mean": 0.70878,
+        "macro_f1_std": 0.01163,
+        "best_epoch_mean": 18.0,
+        "train_seconds_mean": 6.59591
+      },
+      {
+        "embedding_dim": 128,
+        "accuracy_mean": 0.73691,
+        "macro_f1_mean": 0.67254,
+        "macro_f1_std": 0.00592,
+        "best_epoch_mean": 12.0,
+        "train_seconds_mean": 7.57641
+      }
+    ],
+    "dropout": [
+      {
+        "dropout": 0.1,
+        "accuracy_mean": 0.7438,
+        "macro_f1_mean": 0.68081,
+        "macro_f1_std": 0.01121,
+        "best_epoch_mean": 10.33333,
+        "train_seconds_mean": 3.60603
+      },
+      {
+        "dropout": 0.2,
+        "accuracy_mean": 0.75298,
+        "macro_f1_mean": 0.6968,
+        "macro_f1_std": 0.03679,
+        "best_epoch_mean": 13.33333,
+        "train_seconds_mean": 4.60188
+      },
+      {
+        "dropout": 0.3,
+        "accuracy_mean": 0.75941,
+        "macro_f1_mean": 0.70878,
+        "macro_f1_std": 0.01163,
+        "best_epoch_mean": 18.0,
+        "train_seconds_mean": 6.59591
+      },
+      {
+        "dropout": 0.4,
+        "accuracy_mean": 0.75803,
+        "macro_f1_mean": 0.70626,
+        "macro_f1_std": 0.01427,
+        "best_epoch_mean": 23.0,
+        "train_seconds_mean": 6.91141
+      },
+      {
+        "dropout": 0.5,
+        "accuracy_mean": 0.74702,
+        "macro_f1_mean": 0.69382,
+        "macro_f1_std": 0.01855,
+        "best_epoch_mean": 29.66667,
+        "train_seconds_mean": 9.3952
+      }
+    ],
+    "learning_rate": [
+      {
+        "learning_rate": 0.0003,
+        "accuracy_mean": 0.73095,
+        "macro_f1_mean": 0.6406,
+        "macro_f1_std": 0.01063,
+        "best_epoch_mean": 40.0,
+        "train_seconds_mean": 9.38258
+      },
+      {
+        "learning_rate": 0.001,
+        "accuracy_mean": 0.75941,
+        "macro_f1_mean": 0.70878,
+        "macro_f1_std": 0.01163,
+        "best_epoch_mean": 18.0,
+        "train_seconds_mean": 6.59591
+      },
+      {
+        "learning_rate": 0.003,
+        "accuracy_mean": 0.7539,
+        "macro_f1_mean": 0.69312,
+        "macro_f1_std": 0.01928,
+        "best_epoch_mean": 6.0,
+        "train_seconds_mean": 2.57914
+      },
+      {
+        "learning_rate": 0.01,
+        "accuracy_mean": 0.75482,
+        "macro_f1_mean": 0.69679,
+        "macro_f1_std": 0.01999,
+        "best_epoch_mean": 3.0,
+        "train_seconds_mean": 1.96376
+      }
+    ],
+    "batch_size": [
+      {
+        "batch_size": 16,
+        "accuracy_mean": 0.75803,
+        "macro_f1_mean": 0.69875,
+        "macro_f1_std": 0.02294,
+        "best_epoch_mean": 12.66667,
+        "train_seconds_mean": 7.70019
+      },
+      {
+        "batch_size": 32,
+        "accuracy_mean": 0.75941,
+        "macro_f1_mean": 0.70878,
+        "macro_f1_std": 0.01163,
+        "best_epoch_mean": 18.0,
+        "train_seconds_mean": 6.59591
+      },
+      {
+        "batch_size": 64,
+        "accuracy_mean": 0.75666,
+        "macro_f1_mean": 0.70102,
+        "macro_f1_std": 0.01564,
+        "best_epoch_mean": 22.66667,
+        "train_seconds_mean": 3.77634
+      },
+      {
+        "batch_size": 128,
+        "accuracy_mean": 0.74656,
+        "macro_f1_mean": 0.68467,
+        "macro_f1_std": 0.0324,
+        "best_epoch_mean": 30.33333,
+        "train_seconds_mean": 3.11835
+      }
+    ]
+  },
+  "leader": {
+    "embedding_dim": 64,
+    "hidden_size": 64,
+    "hidden_layers": 0,
+    "activation": "relu",
+    "residual": false,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "accuracy_mean": 0.7640036730945822,
+    "macro_f1_mean": 0.7124019440924269,
+    "macro_f1_std": 0.019496670860850048,
+    "best_epoch_mean": 24.666666666666668,
+    "train_seconds_mean": 6.332038994333061,
+    "parameters": 239427
+  },
+  "chosen": {
+    "embedding_dim": 64,
+    "hidden_size": 64,
+    "hidden_layers": 0,
+    "activation": "relu",
+    "residual": false,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "accuracy_mean": 0.7640036730945822,
+    "macro_f1_mean": 0.7124019440924269,
+    "macro_f1_std": 0.019496670860850048,
+    "best_epoch_mean": 24.666666666666668,
+    "train_seconds_mean": 6.332038994333061,
+    "parameters": 239427
+  },
+  "timing": {
+    "coefficients": {
+      "c0": 0.0006071481963034159,
+      "c1": 9.432237094164165e-11,
+      "c2": 4.7034570167970125e-09,
+      "c3": 3.4265972882967787e-09
+    },
+    "r_squared": 0.9883810397376963,
+    "mean_error_fit": 5.020970172086129,
+    "mean_error_check": 8.068356987839328,
+    "samples": 3384,
+    "measurements": [
+      {
+        "группа": "H",
+        "embedding_dim": 64,
+        "hidden_size": 16,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 2160,
+        "P": 240323,
+        "замер, с": 0.22973,
+        "forward": 0.05467,
+        "backward": 0.04483,
+        "update": 0.1162,
+        "расчёт, с": 0.23247,
+        "ошибка, %": 1.19359
+      },
+      {
+        "группа": "H",
+        "embedding_dim": 64,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 8640,
+        "P": 243587,
+        "замер, с": 0.23185,
+        "forward": 0.0564,
+        "backward": 0.04497,
+        "update": 0.11675,
+        "расчёт, с": 0.23617,
+        "ошибка, %": 1.86415
+      },
+      {
+        "группа": "H",
+        "embedding_dim": 64,
+        "hidden_size": 256,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 34560,
+        "P": 256643,
+        "замер, с": 0.25024,
+        "forward": 0.06632,
+        "backward": 0.0494,
+        "update": 0.12106,
+        "расчёт, с": 0.25098,
+        "ошибка, %": 0.29321
+      },
+      {
+        "группа": "H",
+        "embedding_dim": 64,
+        "hidden_size": 1024,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 138240,
+        "P": 308867,
+        "замер, с": 0.3374,
+        "forward": 0.10844,
+        "backward": 0.07259,
+        "update": 0.14241,
+        "расчёт, с": 0.31019,
+        "ошибка, %": -8.06725
+      },
+      {
+        "группа": "L",
+        "embedding_dim": 64,
+        "hidden_size": 256,
+        "hidden_layers": 0,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 384,
+        "P": 239427,
+        "замер, с": 0.2063,
+        "forward": 0.04647,
+        "backward": 0.03972,
+        "update": 0.10659,
+        "расчёт, с": 0.23146,
+        "ошибка, %": 12.19382
+      },
+      {
+        "группа": "L",
+        "embedding_dim": 64,
+        "hidden_size": 256,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 34560,
+        "P": 256643,
+        "замер, с": 0.25069,
+        "forward": 0.06612,
+        "backward": 0.05006,
+        "update": 0.12102,
+        "расчёт, с": 0.25098,
+        "ошибка, %": 0.11599
+      },
+      {
+        "группа": "L",
+        "embedding_dim": 64,
+        "hidden_size": 256,
+        "hidden_layers": 2,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 165888,
+        "P": 322435,
+        "замер, с": 0.33491,
+        "forward": 0.09147,
+        "backward": 0.07424,
+        "update": 0.15529,
+        "расчёт, с": 0.3258,
+        "ошибка, %": -2.72234
+      },
+      {
+        "группа": "L",
+        "embedding_dim": 64,
+        "hidden_size": 256,
+        "hidden_layers": 3,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 297216,
+        "P": 388227,
+        "замер, с": 0.40082,
+        "forward": 0.11668,
+        "backward": 0.09594,
+        "update": 0.17365,
+        "расчёт, с": 0.40061,
+        "ошибка, %": -0.05022
+      },
+      {
+        "группа": "L",
+        "embedding_dim": 64,
+        "hidden_size": 256,
+        "hidden_layers": 4,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 428544,
+        "P": 454019,
+        "замер, с": 0.46302,
+        "forward": 0.13808,
+        "backward": 0.11547,
+        "update": 0.1949,
+        "расчёт, с": 0.47543,
+        "ошибка, %": 2.68123
+      },
+      {
+        "группа": "d",
+        "embedding_dim": 16,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 2496,
+        "P": 61091,
+        "замер, с": 0.12805,
+        "forward": 0.0385,
+        "backward": 0.03358,
+        "update": 0.0466,
+        "расчёт, с": 0.10752,
+        "ошибка, %": -16.03547
+      },
+      {
+        "группа": "d",
+        "embedding_dim": 32,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 4544,
+        "P": 121923,
+        "замер, с": 0.16441,
+        "forward": 0.04706,
+        "backward": 0.03759,
+        "update": 0.06743,
+        "расчёт, с": 0.1504,
+        "ошибка, %": -8.52027
+      },
+      {
+        "группа": "d",
+        "embedding_dim": 128,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 16832,
+        "P": 486915,
+        "замер, с": 0.36304,
+        "forward": 0.07187,
+        "backward": 0.06182,
+        "update": 0.21591,
+        "расчёт, с": 0.40772,
+        "ошибка, %": 12.30634
+      },
+      {
+        "группа": "d",
+        "embedding_dim": 256,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 33216,
+        "P": 973571,
+        "замер, с": 0.77716,
+        "forward": 0.13019,
+        "backward": 0.12282,
+        "update": 0.50193,
+        "расчёт, с": 0.75081,
+        "ошибка, %": -3.39153
+      },
+      {
+        "группа": "V",
+        "embedding_dim": 64,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 1,
+        "batch_size": 32,
+        "V": 7787,
+        "F": 8640,
+        "P": 502723,
+        "замер, с": 0.35659,
+        "forward": 0.05636,
+        "backward": 0.05544,
+        "update": 0.23071,
+        "расчёт, с": 0.36537,
+        "ошибка, %": 2.46314
+      },
+      {
+        "группа": "V",
+        "embedding_dim": 64,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 5,
+        "batch_size": 32,
+        "V": 1703,
+        "F": 8640,
+        "P": 113347,
+        "замер, с": 0.17627,
+        "forward": 0.05317,
+        "backward": 0.04214,
+        "update": 0.06815,
+        "расчёт, с": 0.17124,
+        "ошибка, %": -2.85142
+      },
+      {
+        "группа": "B",
+        "embedding_dim": 64,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 16,
+        "V": 3738,
+        "F": 8640,
+        "P": 243587,
+        "замер, с": 0.42352,
+        "forward": 0.09392,
+        "backward": 0.07876,
+        "update": 0.22442,
+        "расчёт, с": 0.42198,
+        "ошибка, %": -0.36536
+      },
+      {
+        "группа": "B",
+        "embedding_dim": 64,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 64,
+        "V": 3738,
+        "F": 8640,
+        "P": 243587,
+        "замер, с": 0.1344,
+        "forward": 0.03784,
+        "backward": 0.02977,
+        "update": 0.05935,
+        "расчёт, с": 0.14327,
+        "ошибка, %": 6.60016
+      },
+      {
+        "группа": "B",
+        "embedding_dim": 64,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 128,
+        "V": 3738,
+        "F": 8640,
+        "P": 243587,
+        "замер, с": 0.09079,
+        "forward": 0.03267,
+        "backward": 0.02138,
+        "update": 0.03258,
+        "расчёт, с": 0.09865,
+        "ошибка, %": 8.662
+      },
+      {
+        "группа": "проверка",
+        "embedding_dim": 64,
+        "hidden_size": 64,
+        "hidden_layers": 2,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 16896,
+        "P": 247747,
+        "замер, с": 0.25011,
+        "forward": 0.06358,
+        "backward": 0.04993,
+        "update": 0.12291,
+        "расчёт, с": 0.24089,
+        "ошибка, %": -3.68653
+      },
+      {
+        "группа": "проверка",
+        "embedding_dim": 64,
+        "hidden_size": 64,
+        "hidden_layers": 4,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 33408,
+        "P": 256067,
+        "замер, с": 0.29832,
+        "forward": 0.07927,
+        "backward": 0.06191,
+        "update": 0.14279,
+        "расчёт, с": 0.25032,
+        "ошибка, %": -16.08887
+      },
+      {
+        "группа": "проверка",
+        "embedding_dim": 96,
+        "hidden_size": 128,
+        "hidden_layers": 2,
+        "min_frequency": 2,
+        "batch_size": 32,
+        "V": 3738,
+        "F": 58368,
+        "P": 388163,
+        "замер, с": 0.34571,
+        "forward": 0.08196,
+        "backward": 0.06602,
+        "update": 0.18377,
+        "расчёт, с": 0.34797,
+        "ошибка, %": 0.65244
+      },
+      {
+        "группа": "проверка",
+        "embedding_dim": 64,
+        "hidden_size": 512,
+        "hidden_layers": 1,
+        "min_frequency": 3,
+        "batch_size": 32,
+        "V": 2589,
+        "F": 69120,
+        "P": 200515,
+        "замер, с": 0.25704,
+        "forward": 0.08305,
+        "backward": 0.05681,
+        "update": 0.10253,
+        "расчёт, с": 0.23405,
+        "ошибка, %": -8.94322
+      },
+      {
+        "группа": "проверка",
+        "embedding_dim": 128,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 2,
+        "batch_size": 64,
+        "V": 3738,
+        "F": 16832,
+        "P": 486915,
+        "замер, с": 0.22246,
+        "forward": 0.0616,
+        "backward": 0.04374,
+        "update": 0.10992,
+        "расчёт, с": 0.25416,
+        "ошибка, %": 14.24804
+      },
+      {
+        "группа": "проверка",
+        "embedding_dim": 32,
+        "hidden_size": 64,
+        "hidden_layers": 1,
+        "min_frequency": 1,
+        "batch_size": 16,
+        "V": 7787,
+        "F": 4544,
+        "P": 251491,
+        "замер, с": 0.42511,
+        "forward": 0.08668,
+        "backward": 0.07749,
+        "update": 0.23423,
+        "расчёт, с": 0.40474,
+        "ошибка, %": -4.79104
+      }
+    ],
+    "base": {
+      "operations": 8640,
+      "parameters": 243587,
+      "seconds": 0.23617418929161418,
+      "measured": 0.23185212899988983,
+      "parts": {
+        "накладные расходы шагов": 0.06435770880816208,
+        "умножения матриц в слоях": 0.0027642944065021787,
+        "обновление параметров (Adam)": 0.12144430434115659,
+        "выборка и усреднение векторов слов": 0.04760788173579335
+      },
+      "phases": {
+        "прямой проход": 0.2432429205770002,
+        "обратный проход": 0.19396099655944135,
+        "шаг оптимизатора": 0.5035662450198352,
+        "прочее": 0.059229837843723265
+      }
+    },
+    "what_if": [
+      {
+        "изменение": "первый вариант",
+        "расчёт, с": 0.2362,
+        "замер, с": 0.2319,
+        "расчёт, раз": 1.0,
+        "замер, раз": 1.0
+      },
+      {
+        "изменение": "+1 скрытый слой (L = 2)",
+        "расчёт, с": 0.2409,
+        "замер, с": 0.2501,
+        "расчёт, раз": 1.02,
+        "замер, раз": 1.0787
+      },
+      {
+        "изменение": "+3 скрытых слоя (L = 4)",
+        "расчёт, с": 0.2503,
+        "замер, с": 0.2983,
+        "расчёт, раз": 1.0599,
+        "замер, раз": 1.2867
+      },
+      {
+        "изменение": "H × 4 (256 нейронов)",
+        "расчёт, с": 0.251,
+        "замер, с": 0.2502,
+        "расчёт, раз": 1.0627,
+        "замер, раз": 1.0793
+      },
+      {
+        "изменение": "H × 16 (1024 нейрона)",
+        "расчёт, с": 0.3102,
+        "замер, с": 0.3374,
+        "расчёт, раз": 1.3134,
+        "замер, раз": 1.4553
+      },
+      {
+        "изменение": "d × 2 (128)",
+        "расчёт, с": 0.4077,
+        "замер, с": 0.363,
+        "расчёт, раз": 1.7263,
+        "замер, раз": 1.5658
+      },
+      {
+        "изменение": "словарь × 2 (7787 токенов)",
+        "расчёт, с": 0.3654,
+        "замер, с": 0.3566,
+        "расчёт, раз": 1.547,
+        "замер, раз": 1.538
+      },
+      {
+        "изменение": "пакет × 2 (64)",
+        "расчёт, с": 0.1433,
+        "замер, с": 0.1344,
+        "расчёт, раз": 0.6066,
+        "замер, раз": 0.5797
+      },
+      {
+        "изменение": "пакет ÷ 2 (16)",
+        "расчёт, с": 0.422,
+        "замер, с": 0.4235,
+        "расчёт, раз": 1.7867,
+        "замер, раз": 1.8267
+      }
+    ]
+  }
+}

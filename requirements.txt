@@ -1,0 +1,15 @@
+# Python 3.10-3.13. PyTorch для процессора (без CUDA) ставится с отдельного
+# индекса, см. README.md:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+kagglehub==1.0.2
+transformers==5.20.2
+tokenizers==0.23.3
+jupyter==1.1.1
+nbconvert==7.17.2
+ipykernel==7.3.0
